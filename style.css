@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  min-height: 100vh;
+}
+
+header {
+  background: #b71c1c;
+  color: white;
+  padding: 20px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+nav a {
+  color: #ffcdd2;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 15px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: white;
+  border-bottom-color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.radical-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 14px;
+}
+
+.radical-btn {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.radical-btn:hover {
+  border-color: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(183,28,28,0.15);
+}
+
+.radical-btn.active {
+  border-color: #b71c1c;
+  background: #ffebee;
+}
+
+.radical-char {
+  font-size: 38px;
+  line-height: 1;
+  font-family: 'KaiTi', 'STKaiti', serif;
+}
+
+.radical-name {
+  font-size: 12px;
+  color: #888;
+}
+
+.detail-panel {
+  flex: 1;
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  min-height: 300px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 20px;
+}
+
+.placeholder {
+  color: #aaa;
+  text-align: center;
+  margin-top: 100px;
+  font-size: 15px;
+}
+
+.detail-char {
+  font-size: 64px;
+  font-family: 'KaiTi', 'STKaiti', serif;
+  color: #b71c1c;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.detail-name {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.detail-meaning {
+  background: #fff3e0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.detail-meaning strong {
+  color: #e65100;
+}
+
+.chars-title {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chars-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.chars-list li {
+  background: #f5f5f5;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.chars-list li .big {
+  font-size: 22px;
+  font-family: 'KaiTi', 'STKaiti', serif;
+  margin-right: 6px;
+}
+
+/* Упражнения */
+.exercise-container {
+  flex-direction: column;
+  align-items: center;
+  max-width: 700px;
+}
+
+.progress, .score {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.score {
+  margin-bottom: 24px;
+}
+
+.score span {
+  color: #b71c1c;
+  font-weight: 700;
+}
+
+.exercise-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.exercise-word {
+  font-size: 90px;
+  font-family: 'KaiTi', 'STKaiti', serif;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.exercise-word .blank {
+  color: #b71c1c;
+  border-bottom: 4px solid #b71c1c;
+  padding: 0 8px;
+}
+
+.exercise-meaning {
+  color: #888;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.option-btn {
+  font-size: 40px;
+  font-family: 'KaiTi', 'STKaiti', serif;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #b71c1c;
+  transform: translateY(-2px);
+}
+
+.option-btn.correct {
+  border-color: #2e7d32;
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.option-btn.wrong {
+  border-color: #c62828;
+  background: #ffebee;
+  color: #c62828;
+  animation: shake 0.3s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+.feedback {
+  margin-top: 20px;
+  font-size: 17px;
+  min-height: 26px;
+  font-weight: 600;
+}
+
+.feedback.ok { color: #2e7d32; }
+.feedback.err { color: #c62828; }
+
+.next-btn {
+  margin-top: 20px;
+  background: #b71c1c;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.next-btn:hover {
+  background: #8e1414;
+}
+
+@media (max-width: 800px) {
+  .container {
+    flex-direction: column;
+  }
+  .detail-panel {
+    position: static;
+    width: 100%;
+  }
+}
+/* Стили для вертикального отображения иероглифа */
+.char-vertical {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.char-vertical .char-top {
+  margin-bottom: -5px; 
+  font-size: 0.9em;
+}
+
+.char-vertical .char-bottom {
+  margin-top: -5px;
+}
+
+/* Если знак вопроса стоит сверху, немного приподнимаем его */
+.char-vertical .char-top .blank {
+  font-size: 0.8em; 
+  border-bottom: none; /* Убираем подчеркивание для верхней части, чтобы было аккуратнее */
+  border-top: 4px solid #b71c1c; /* Добавляем линию сверху, чтобы показать пропуск */
+}
+
+/* Стили для переключателя языков */
+.lang-switch {
+  position: relative;
+  display: inline-block;
+  width: 70px;
+  height: 32px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.lang-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #fff;
+  border-radius: 30px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Сам движущийся кружок */
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 24px;
+  width: 24px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #b71c1c;
+  border-radius: 50%;
+  transition: 0.3s;
+  z-index: 2;
+}
+
+/* Текст внутри */
+.lang-text {
+  font-size: 12px;
+  font-weight: bold;
+  color: #888;
+  z-index: 1;
+  transition: 0.3s;
+}
+
+.ru-text { color: white; } /* Когда кружок слева, RU белый */
+.en-text { color: #888; }
+
+/* Когда переключатель нажат (EN) */
+input:checked + .slider::before {
+  transform: translateX(38px);
+  background-color: #b71c1c;
+}
+
+input:checked + .slider .ru-text {
+  color: #888;
+}
+
+input:checked + .slider .en-text {
+  color: white;
+}

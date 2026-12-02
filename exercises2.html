@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercises 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="pageTitle">Упражнения 2</h1>
+    <nav>
+      <a href="index.html" id="navGuide">Справочник</a>
+      <a href="exercises.html" id="navExercises">Упражнения 1</a>
+      <a href="exercises2.html" id="navPart2" class="active">Упражнения 2</a>
+      <label class="lang-switch" style="float: right; margin-top: 5px;">
+        <input type="checkbox" id="langCheckbox">
+        <span class="slider">
+          <span class="lang-text ru-text">RU</span>
+          <span class="lang-text en-text">EN</span>
+        </span>
+      </label>
+    </nav>
+  </header>
+
+  <main class="container exercise-container">
+    <div class="progress">Задание <span id="currentNum">1</span> из <span id="totalNum">10</span></div>
+    <div class="score">Правильно: <span id="score">0</span></div>
+    <div class="exercise-card" id="exerciseCard"></div>
+    <div class="feedback" id="feedback"></div>
+    <button id="nextBtn" class="next-btn" style="display:none;">Следующее задание →</button>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="exercises2.js"></script>
+</body>
+</html>

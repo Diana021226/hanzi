@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ключи китайского языка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="pageTitle">Ключи китайского языка</h1>
+    <nav>
+      <a href="index.html" class="active" id="navGuide">Справочник</a>
+      <a href="exercises.html" id="navExercises">Упражнения 1</a>
+      <a href="exercises2.html" id="navPart2">Упражнения 2</a>
+      <label class="lang-switch" style="float: right; margin-top: 5px;">
+  <input type="checkbox" id="langCheckbox">
+  <span class="slider">
+    <span class="lang-text ru-text">RU</span>
+    <span class="lang-text en-text">EN</span>
+  </span>
+</label>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="radical-grid" id="radicalGrid">
+      <!-- Кнопки ключей генерируются скриптом -->
+    </section>
+
+    <section class="detail-panel" id="detailPanel">
+      <p class="placeholder">👈 Нажмите на ключ, чтобы увидеть его значение и иероглифы</p>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
